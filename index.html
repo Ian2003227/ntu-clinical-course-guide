@@ -183,6 +183,18 @@
     margin-bottom: 10px;
   }
   .domain p { font-size: .93rem; color: #43535e; }
+  .domain.domain-highlight { border-top-color: var(--warm); }
+  .domain .callout {
+    margin-top: 14px;
+    display: flex; gap: 12px; align-items: flex-start;
+    background: linear-gradient(135deg, var(--warm-soft), #fbe9c8);
+    border: 1px solid var(--warm);
+    border-radius: 12px;
+    padding: 14px 16px;
+  }
+  .domain .callout .callout-icon { font-size: 1.3rem; line-height: 1; flex: none; }
+  .domain .callout p { font-size: .92rem; color: #6d5723; margin: 0; }
+  .domain .callout p b { display: block; color: #7a5a12; font-size: .98rem; margin-bottom: 3px; }
   .lede { max-width: 760px; margin: 0 auto; color: #43535e; text-align: center; }
   .lede b { color: var(--blue-deep); }
 
@@ -195,13 +207,37 @@
   table.courses td:nth-child(2) { white-space: nowrap; color: var(--blue-deep); font-weight: 700; }
   table.courses tr:last-child td { border-bottom: 0; }
 
-  details.more { margin-top: 18px; background: var(--card); border: 1px solid var(--line); border-radius: 12px; padding: 14px 18px; }
-  details.more summary { cursor: pointer; font-weight: 700; color: var(--blue-deep); }
-  details.more[open] summary { margin-bottom: 10px; }
-  details.more p, details.more li { font-size: .92rem; color: #43535e; }
+  .choice-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 18px; margin-top: 28px; }
+  .choice-card {
+    background: var(--card); border: 1px solid var(--line);
+    border-radius: var(--radius); box-shadow: var(--shadow);
+    padding: 22px 24px; border-top: 3px solid var(--blue-mid);
+  }
+  .choice-card .choice-head { font-weight: 700; color: var(--blue-deep); font-size: 1.02rem; margin-bottom: 14px; letter-spacing: .02em; }
+  .choice-card .chip-row { display: flex; flex-wrap: wrap; gap: 8px; }
+  .choice-card .chip {
+    display: inline-block; background: var(--sky); border: 1px solid var(--line);
+    border-radius: 999px; padding: 6px 14px; font-size: .85rem; color: #43535e;
+  }
+  .choice-card .chip.chip-star { background: var(--warm-soft); border-color: var(--warm); color: #6d5723; font-weight: 700; }
+  .choice-card .choice-list { list-style: none; padding: 0; margin-top: 2px; }
+  .choice-card .choice-list li {
+    display: flex; gap: 10px; align-items: baseline;
+    font-size: .92rem; color: #43535e; padding: 8px 0;
+    border-bottom: 1px dashed var(--line);
+  }
+  .choice-card .choice-list li:last-child { border-bottom: 0; }
+  .choice-card .choice-list .num {
+    flex: none; width: 22px; height: 22px; border-radius: 50%;
+    background: var(--sky); color: var(--blue-deep); font-weight: 700; font-size: .78rem;
+    display: inline-flex; align-items: center; justify-content: center;
+  }
+  .choice-card .choice-note { margin-top: 14px; font-size: .85rem; color: var(--ink-soft); }
+
+  .rule-966-spacer { margin-bottom: 56px; }
 
   /* ── Ethics section (warm) ────────── */
-  .ethics-section { background: var(--warm-soft); border-top: 1px solid var(--warm); border-bottom: 1px solid var(--warm); padding: 1px 0 40px; }
+  .ethics-section { background: var(--warm-soft); border-top: 1px solid var(--warm); border-bottom: 1px solid var(--warm); padding: 40px 0 44px; }
   .ethics-cards { display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; margin-top: 30px; }
   .ethics-card {
     background: var(--card); border: 1px solid var(--line);
@@ -308,7 +344,7 @@
   }
 
   @media (max-width: 720px) {
-    .domains, .ethics-cards, .faculty-grid, .stat-pills { grid-template-columns: 1fr; }
+    .domains, .ethics-cards, .faculty-grid, .stat-pills, .choice-grid { grid-template-columns: 1fr; }
     .timeline { grid-template-columns: 1fr; }
     .step { grid-template-columns: 44px 1fr; gap: 14px; }
     .step .no { width: 44px; height: 44px; font-size: 1.15rem; }
@@ -357,10 +393,13 @@
     <p class="lede">臨床組碩士班學生應完成本組碩士班課程，至少包含<b>心理病理學領域 9 學分</b>、<b>心理衡鑑領域 6 學分</b>、<b>心理治療學領域 6 學分</b>，以及<b>一年全職實習</b>——這就是俗稱的「966」，同時是報考臨床心理師證照的必修門檻。</p>
 
     <div class="domains">
-      <div class="domain">
+      <div class="domain domain-highlight">
         <span class="badge">心理病理 9 學分</span>
-        <p>領域必修課程之外，另有下方 callout 說明的實務規則。</p>
-        <div class="tip">各位老師開設的「特論」課程＝lab meeting，同時計入心理病理學領域的必修學分。</div>
+        <p>領域必修課程之外，另有以下實務規則。</p>
+        <div class="callout">
+          <span class="callout-icon">💡</span>
+          <p><b>特論＝Lab Meeting</b>各位老師開設的「特論」課程，同時計入心理病理學領域的必修學分。</p>
+        </div>
       </div>
       <div class="domain">
         <span class="badge">心理衡鑑 6 學分</span>
@@ -383,19 +422,29 @@
       </table>
     </div>
 
-    <details class="more">
-      <summary>「高等××心理學」擇一清單</summary>
-      <p>＊為建議優先：<b>＊高等認知神經科學、＊高等人格社會心理學、＊高等心理病理學</b>、高等發展心理學、高等工商心理學、高等心理計量學。</p>
-    </details>
-    <details class="more">
-      <summary>領域必選三類（擇一類）</summary>
-      <ol>
-        <li>精神醫療：進階心理診斷與衡鑑＋進階心理治療學</li>
-        <li>健康心理：臨床健康心理治療＋臨床健康心理衡鑑</li>
-        <li>臨床神經：高等臨床神經心理學一＋臨床神經心理衡鑑</li>
-      </ol>
-      <p style="margin-top:10px">附註：任一領域課程若因故無法開課，可提相近課程送臨床組核定抵免。</p>
-    </details>
+    <div class="choice-grid rule-966-spacer">
+      <div class="choice-card">
+        <div class="choice-head">「高等××心理學」擇一清單</div>
+        <div class="chip-row">
+          <span class="chip chip-star">★ 高等認知神經科學</span>
+          <span class="chip chip-star">★ 高等人格社會心理學</span>
+          <span class="chip chip-star">★ 高等心理病理學</span>
+          <span class="chip">高等發展心理學</span>
+          <span class="chip">高等工商心理學</span>
+          <span class="chip">高等心理計量學</span>
+        </div>
+        <p class="choice-note">★ 為建議優先</p>
+      </div>
+      <div class="choice-card">
+        <div class="choice-head">領域必選三類（擇一類）</div>
+        <ul class="choice-list">
+          <li><span class="num">1</span><span><b>精神醫療</b>：進階心理診斷與衡鑑＋進階心理治療學</span></li>
+          <li><span class="num">2</span><span><b>健康心理</b>：臨床健康心理治療＋臨床健康心理衡鑑</span></li>
+          <li><span class="num">3</span><span><b>臨床神經</b>：高等臨床神經心理學一＋臨床神經心理衡鑑</span></li>
+        </ul>
+        <p class="choice-note">附註：任一領域課程若因故無法開課，可提相近課程送臨床組核定抵免。</p>
+      </div>
+    </div>
   </section>
 
   <!-- §3.3 學術倫理 -->
@@ -505,8 +554,8 @@
         <span class="flag">這一年通常沒空寫論文</span>
       </div>
       <div class="tl-node">
-        <div class="year">碩三下－碩四</div>
-        <p>論文撰寫與學位口試。</p>
+        <div class="year">碩四</div>
+        <p>接續碩三下，全力進行論文撰寫與學位口試。</p>
       </div>
     </div>
   </section>
