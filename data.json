@@ -1,0 +1,38 @@
+{
+  "faculty": [
+    {
+      "name": "林耀盛", "nameEn": "Lin, Yaw-Sheng", "title": "教授（兼系主任）",
+      "photo": "assets/faculty/lin-yaw-sheng.jpg",
+      "email": "yawsheng@ntu.edu.tw",
+      "interests": "臨床心理學、健康心理學、文化與社會脈絡下的心理病理分析、社會科學認識論",
+      "profileUrl": "https://www.psy.ntu.edu.tw/index.php/members/faculty/fulltime-faculty/1291-lin-yaw-sheng"
+    },
+    {
+      "name": "張玉玲", "nameEn": "Chang, Yu-Ling", "title": "特聘教授",
+      "photo": "assets/faculty/chang-yu-ling.jpg",
+      "email": "ychang@ntu.edu.tw",
+      "interests": "臨床神經心理學、認知老化與失智症早期偵測、學習與記憶、腦造影、認知訓練與腦可塑性",
+      "profileUrl": "https://www.psy.ntu.edu.tw/index.php/members/faculty/fulltime-faculty/306-chang-yu-ling"
+    },
+    {
+      "name": "陳彥伶", "nameEn": "Chen, Yen-Ling", "title": "助理教授",
+      "photo": "assets/faculty/chen-yen-ling.jpg",
+      "email": "ychen@ntu.edu.tw",
+      "interests": "循證衡鑑與臨床決策、精神病臨床高風險族群早期介入、影響心理健康的社會文化因素",
+      "profileUrl": "https://www.psy.ntu.edu.tw/index.php/members/faculty/fulltime-faculty/2861-chen-yen-ling"
+    }
+  ],
+  "courses": [
+    { "name": "碩士論文", "credits": "6", "note": "必修；不計入 29 學分。亦可採「臨床心理個案研究報告」形式" },
+    { "name": "〔演講系列〕專題討論", "credits": "1×2", "note": "必修" },
+    { "name": "〔研究方法學〕實驗設計", "credits": "3", "note": "必修" },
+    { "name": "高等××心理學", "credits": "3", "note": "必修；由指定清單擇一（見下）" },
+    { "name": "高等心理診斷與衡鑑", "credits": "3", "note": "必修" },
+    { "name": "高等心理治療學", "credits": "3", "note": "必修" },
+    { "name": "精神病理學：理論與實務", "credits": "3", "note": "必修；原則上每學年第一學期必開，因故未開時改開「心理病理學」" },
+    { "name": "實習課程（三領域擇一）", "credits": "3×2", "note": "必修；所選領域須先完成領域相關課程（詳見實習規定區）" },
+    { "name": "領域必選科目（三類擇一類）", "credits": "3×2", "note": "必修" }
+  ],
+  "faq": [],
+  "lastUpdated": "2026-07-08"
+}

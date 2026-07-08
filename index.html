@@ -1,0 +1,586 @@
+<!DOCTYPE html>
+<html lang="zh-Hant-TW">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>臨床心理學組碩士班修課指南｜國立臺灣大學心理學系</title>
+<meta name="description" content="臨床心理學組碩士班修課指南：966 修課規範、學術倫理、實習規定、碩士論文與四年地圖，新生一頁看懂修業規定。">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;500;700&family=Noto+Serif+TC:wght@600;700;900&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --blue-deep: #29506b;
+    --blue: #3c6e8f;
+    --blue-mid: #5886a5;
+    --blue-soft: #a7c3d6;
+    --sky: #edf4f8;
+    --ink: #263239;
+    --ink-soft: #5f7280;
+    --bg: #f5f8fa;
+    --card: #ffffff;
+    --line: #d8e4ec;
+    --warm: #d9a648;
+    --warm-soft: #fdf6e8;
+    --radius: 18px;
+    --shadow: 0 10px 30px rgba(41, 80, 107, .09);
+  }
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  html { scroll-behavior: smooth; }
+  body {
+    font-family: "Noto Sans TC", "PingFang TC", "Microsoft JhengHei", sans-serif;
+    background: var(--bg);
+    color: var(--ink);
+    line-height: 1.75;
+  }
+  h1, h2, h3 { font-family: "Noto Serif TC", "Noto Sans TC", serif; }
+
+  /* ── Hero ─────────────────────────── */
+  .hero {
+    position: relative;
+    background:
+      radial-gradient(1100px 480px at 85% -10%, rgba(255, 236, 200, .18), transparent 60%),
+      radial-gradient(900px 500px at 5% 115%, rgba(255,255,255,.12), transparent 60%),
+      linear-gradient(135deg, #234459 0%, var(--blue-deep) 45%, var(--blue) 100%);
+    color: #f4f9fc;
+    padding: 70px 24px 92px;
+    text-align: center;
+    overflow: hidden;
+  }
+  .hero .eyebrow {
+    display: inline-block;
+    letter-spacing: .32em;
+    text-indent: .32em;
+    font-size: .85rem;
+    color: #cfe2ee;
+    border: 1px solid rgba(207,226,238,.5);
+    border-radius: 999px;
+    padding: 6px 18px;
+    margin-bottom: 22px;
+  }
+  .hero h1 {
+    font-size: clamp(1.9rem, 5.2vw, 3.2rem);
+    font-weight: 900;
+    letter-spacing: .08em;
+    margin-bottom: 14px;
+  }
+  .hero p.sub {
+    font-size: clamp(.98rem, 2.1vw, 1.12rem);
+    color: #dcebf4;
+    max-width: 640px;
+    margin: 0 auto 34px;
+  }
+  .hero .actions { display: flex; gap: 12px; justify-content: center; flex-wrap: wrap; }
+  .btn {
+    display: inline-flex; align-items: center; gap: 8px;
+    padding: 11px 22px;
+    border-radius: 999px;
+    font-size: .95rem; font-weight: 500;
+    text-decoration: none;
+    border: 0; cursor: pointer;
+    font-family: inherit;
+    transition: transform .15s ease, box-shadow .15s ease, background .15s ease, opacity .15s ease;
+  }
+  .btn:hover { transform: translateY(-2px); }
+  .btn-warm {
+    background: linear-gradient(135deg, #e6bc6a, var(--warm));
+    color: #43300c;
+    box-shadow: 0 6px 18px rgba(0,0,0,.2);
+  }
+  .btn-ghost {
+    border: 1.5px solid rgba(244,249,252,.6);
+    color: #f4f9fc;
+    background: transparent;
+  }
+  .btn-ghost:hover { background: rgba(244,249,252,.12); }
+  .btn-solid { background: var(--blue); color: #fff; box-shadow: 0 6px 16px rgba(60,110,143,.3); }
+  .btn-solid:hover { background: var(--blue-deep); }
+  .btn-line { border: 1.5px solid var(--blue); color: var(--blue); background: transparent; }
+  .btn-line:hover { background: rgba(60,110,143,.07); }
+
+  .hero .wave {
+    position: absolute; left: 0; right: 0; bottom: -1px;
+    display: block; width: 100%; height: 56px;
+  }
+
+  .stat-pills { display: flex; gap: 14px; justify-content: center; flex-wrap: wrap; margin-top: 34px; }
+  .stat-pill {
+    background: rgba(255,255,255,.08);
+    border: 1px solid rgba(244,249,252,.35);
+    border-radius: 16px;
+    padding: 12px 22px;
+    min-width: 150px;
+  }
+  .stat-pill .num { font-family: "Noto Serif TC", serif; font-weight: 900; font-size: 1.4rem; color: #fff; }
+  .stat-pill .note { font-size: .78rem; color: #cfe2ee; margin-top: 2px; }
+
+  /* ── Layout ───────────────────────── */
+  main { max-width: 980px; margin: 0 auto; padding: 0 20px 40px; }
+  section { scroll-margin-top: 20px; }
+  .section-head { text-align: center; margin: 60px 0 38px; }
+  .section-head h2 { font-size: clamp(1.5rem, 3.4vw, 2rem); color: var(--blue-deep); letter-spacing: .08em; }
+  .section-head p { color: var(--ink-soft); margin-top: 8px; }
+  .section-head .zh-num {
+    display: block; font-size: .8rem; letter-spacing: .5em; text-indent: .5em;
+    color: var(--warm); margin-bottom: 6px; font-weight: 700;
+  }
+
+  .card {
+    background: var(--card);
+    border: 1px solid var(--line);
+    border-radius: var(--radius);
+    box-shadow: var(--shadow);
+    padding: 26px 28px;
+    min-width: 0;
+  }
+  .card h3 { color: var(--blue-deep); font-size: 1.15rem; margin-bottom: 8px; letter-spacing: .04em; }
+  .card p, .card li { color: #43535e; }
+  .card ol, .card ul { padding-left: 1.4em; margin-top: 8px; }
+  .card .tip {
+    margin-top: 14px;
+    background: var(--warm-soft);
+    border-left: 4px solid var(--warm);
+    border-radius: 8px;
+    padding: 10px 14px;
+    font-size: .93rem;
+    color: #6d5723;
+  }
+  .card .warn {
+    margin-top: 14px;
+    background: var(--sky);
+    border-left: 4px solid var(--blue);
+    border-radius: 8px;
+    padding: 10px 14px;
+    font-size: .93rem;
+    color: var(--blue-deep);
+  }
+  .card .danger {
+    margin-top: 14px;
+    background: #fbebe9;
+    border-left: 4px solid #b0413e;
+    border-radius: 8px;
+    padding: 10px 14px;
+    font-size: .93rem;
+    color: #7a2c29;
+    font-weight: 700;
+  }
+
+  /* ── 966 domain cards ─────────────── */
+  .domains { display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; margin-top: 30px; }
+  .domain {
+    background: var(--card); border: 1px solid var(--line);
+    border-radius: var(--radius); box-shadow: var(--shadow);
+    padding: 24px; border-top: 3px solid var(--blue-mid);
+  }
+  .domain .badge {
+    display: inline-block;
+    font-family: "Noto Serif TC", serif;
+    font-weight: 900; font-size: 1.05rem;
+    color: var(--blue-deep);
+    background: var(--sky);
+    border-radius: 8px;
+    padding: 2px 12px;
+    margin-bottom: 10px;
+  }
+  .domain p { font-size: .93rem; color: #43535e; }
+  .lede { max-width: 760px; margin: 0 auto; color: #43535e; text-align: center; }
+  .lede b { color: var(--blue-deep); }
+
+  /* ── Course table ─────────────────── */
+  .table-wrap { margin-top: 30px; overflow-x: auto; }
+  .table-caption { font-weight: 700; color: var(--blue-deep); margin-bottom: 10px; }
+  table.courses { width: 100%; border-collapse: collapse; background: var(--card); border-radius: var(--radius); overflow: hidden; box-shadow: var(--shadow); min-width: 560px; }
+  table.courses th, table.courses td { padding: 12px 16px; text-align: left; border-bottom: 1px solid var(--line); font-size: .93rem; }
+  table.courses th { background: var(--sky); color: var(--blue-deep); font-weight: 700; }
+  table.courses td:nth-child(2) { white-space: nowrap; color: var(--blue-deep); font-weight: 700; }
+  table.courses tr:last-child td { border-bottom: 0; }
+
+  details.more { margin-top: 18px; background: var(--card); border: 1px solid var(--line); border-radius: 12px; padding: 14px 18px; }
+  details.more summary { cursor: pointer; font-weight: 700; color: var(--blue-deep); }
+  details.more[open] summary { margin-bottom: 10px; }
+  details.more p, details.more li { font-size: .92rem; color: #43535e; }
+
+  /* ── Ethics section (warm) ────────── */
+  .ethics-section { background: var(--warm-soft); border-top: 1px solid var(--warm); border-bottom: 1px solid var(--warm); padding: 1px 0 40px; }
+  .ethics-cards { display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; margin-top: 30px; }
+  .ethics-card {
+    background: var(--card); border: 1px solid var(--line);
+    border-radius: var(--radius); box-shadow: var(--shadow);
+    padding: 22px; border-top: 3px solid var(--warm);
+  }
+  .ethics-card .no {
+    display: inline-flex; align-items: center; justify-content: center;
+    width: 30px; height: 30px; border-radius: 50%;
+    background: var(--warm); color: #43300c; font-weight: 900;
+    margin-bottom: 10px;
+  }
+  .ethics-card p { font-size: .93rem; color: #43535e; }
+  .ethics-warn {
+    max-width: 760px; margin: 26px auto 0;
+    background: #fbebe9; border-left: 4px solid #b0413e;
+    border-radius: 8px; padding: 14px 18px;
+    color: #7a2c29; font-weight: 700; text-align: center;
+  }
+
+  /* ── Steps (internship) ───────────── */
+  .step { display: grid; grid-template-columns: 56px 1fr; gap: 18px; margin-bottom: 22px; }
+  .step .no {
+    width: 56px; height: 56px;
+    border-radius: 50%;
+    background: var(--card);
+    border: 2px solid var(--blue);
+    color: var(--blue);
+    font-family: "Noto Serif TC", serif;
+    font-size: 1.4rem; font-weight: 900;
+    display: flex; align-items: center; justify-content: center;
+    box-shadow: var(--shadow);
+    position: relative; z-index: 1;
+  }
+  .step .rail { position: relative; }
+  .step:not(:last-of-type) .rail::after {
+    content: "";
+    position: absolute; top: 60px; bottom: -22px; left: 27px;
+    border-left: 2px dashed var(--blue-soft);
+  }
+  .step .card { padding: 18px 22px; }
+  .step .card p { font-size: .95rem; }
+
+  /* ── Timeline (四年地圖) ──────────── */
+  .timeline { display: grid; grid-template-columns: repeat(4, 1fr); gap: 16px; margin-top: 30px; }
+  .tl-node {
+    background: var(--card); border: 1px solid var(--line);
+    border-radius: var(--radius); box-shadow: var(--shadow);
+    padding: 20px; position: relative; border-top: 3px solid var(--blue);
+  }
+  .tl-node .year { font-family: "Noto Serif TC", serif; font-weight: 900; color: var(--blue-deep); font-size: 1.1rem; margin-bottom: 8px; }
+  .tl-node p { font-size: .9rem; color: #43535e; }
+  .tl-node .flag { display: inline-block; margin-top: 8px; background: var(--warm-soft); color: #6d5723; border-radius: 6px; padding: 2px 8px; font-size: .78rem; font-weight: 700; }
+
+  /* ── Faculty ──────────────────────── */
+  .faculty-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 20px; margin-top: 30px; }
+  .faculty-card {
+    background: var(--card); border: 1px solid var(--line);
+    border-radius: var(--radius); box-shadow: var(--shadow);
+    padding: 24px; text-align: center;
+  }
+  .faculty-card img {
+    width: 128px; height: 128px; object-fit: cover;
+    border-radius: 50%; margin: 0 auto 14px;
+    display: block; border: 3px solid var(--sky);
+  }
+  .faculty-card h3 { margin-bottom: 2px; }
+  .faculty-card .title { color: var(--blue); font-size: .88rem; font-weight: 700; margin-bottom: 10px; }
+  .faculty-card .interests { font-size: .87rem; color: #43535e; margin-bottom: 12px; min-height: 4.5em; }
+  .faculty-card a.mail { color: var(--blue-deep); font-size: .88rem; font-weight: 700; text-decoration: none; }
+  .faculty-card a.mail:hover { text-decoration: underline; }
+  .faculty-card a.profile { display: block; margin-top: 10px; font-size: .82rem; color: var(--ink-soft); text-decoration: none; }
+  .faculty-card a.profile:hover { color: var(--blue); }
+
+  /* ── Space booking banner ─────────── */
+  .banner {
+    margin-top: 60px;
+    background: linear-gradient(135deg, var(--blue-deep), var(--blue));
+    border-radius: var(--radius);
+    box-shadow: var(--shadow);
+    padding: 26px 30px;
+    display: flex; align-items: center; gap: 20px; flex-wrap: wrap;
+    color: #f4f9fc;
+  }
+  .banner .ico { font-size: 2.2rem; }
+  .banner .text { flex: 1; min-width: 220px; }
+  .banner h3 { color: #fff; font-size: 1.1rem; margin-bottom: 4px; }
+  .banner p { color: #dcebf4; font-size: .92rem; }
+
+  /* ── Downloads ─────────────────────── */
+  .downloads { display: flex; gap: 14px; justify-content: center; flex-wrap: wrap; margin-top: 30px; }
+
+  .disclaimer { max-width: 760px; margin: 40px auto 0; text-align: center; color: var(--ink-soft); font-size: .88rem; }
+  .updated { text-align: center; color: var(--ink-soft); font-size: .85rem; margin-top: 10px; }
+
+  /* ── Footer ───────────────────────── */
+  footer {
+    margin-top: 72px;
+    background: var(--blue-deep);
+    color: #cfe0ec;
+    text-align: center;
+    padding: 36px 20px;
+    font-size: .95rem;
+  }
+
+  @media (max-width: 720px) {
+    .domains, .ethics-cards, .faculty-grid, .stat-pills { grid-template-columns: 1fr; }
+    .timeline { grid-template-columns: 1fr; }
+    .step { grid-template-columns: 44px 1fr; gap: 14px; }
+    .step .no { width: 44px; height: 44px; font-size: 1.15rem; }
+    .step:not(:last-of-type) .rail::after { left: 21px; top: 48px; }
+    .card { padding: 20px 16px; }
+    .banner { flex-direction: column; text-align: center; }
+  }
+</style>
+</head>
+<body>
+
+<header class="hero">
+  <span class="eyebrow">國立臺灣大學心理學系</span>
+  <h1>臨床心理學組碩士班修課指南</h1>
+  <p class="sub">966 學分規範、一年全職實習、碩士論文與學術倫理——新生需要知道的修業規定，一頁看懂。</p>
+  <div class="actions">
+    <a class="btn btn-warm" href="#rule-966">966 修課規範</a>
+    <a class="btn btn-ghost" href="#ethics">學術倫理</a>
+    <a class="btn btn-ghost" href="#internship">實習規定</a>
+    <a class="btn btn-ghost" href="#thesis">碩士論文</a>
+    <a class="btn btn-ghost" href="#timeline">四年地圖</a>
+    <a class="btn btn-ghost" href="#faculty">臨床組師資</a>
+  </div>
+  <div class="stat-pills">
+    <div class="stat-pill">
+      <div class="num">必修 29 學分</div>
+      <div class="note">不含碩士論文 6 學分</div>
+    </div>
+    <div class="stat-pill">
+      <div class="num">學術倫理 6 小時</div>
+    </div>
+    <div class="stat-pill">
+      <div class="num">全職實習 1 年</div>
+    </div>
+  </div>
+  <svg class="wave" viewBox="0 0 1440 56" preserveAspectRatio="none" xmlns="http://www.w3.org/2000/svg"><path d="M0,32 C320,64 640,0 960,16 C1200,28 1360,44 1440,36 L1440,56 L0,56 Z" fill="#f5f8fa"/></svg>
+</header>
+
+<main>
+  <!-- §3.2 966 修課規範 -->
+  <section id="rule-966">
+    <div class="section-head">
+      <span class="zh-num">修課核心</span>
+      <h2>966 修課規範</h2>
+    </div>
+    <p class="lede">臨床組碩士班學生應完成本組碩士班課程，至少包含<b>心理病理學領域 9 學分</b>、<b>心理衡鑑領域 6 學分</b>、<b>心理治療學領域 6 學分</b>，以及<b>一年全職實習</b>——這就是俗稱的「966」，同時是報考臨床心理師證照的必修門檻。</p>
+
+    <div class="domains">
+      <div class="domain">
+        <span class="badge">心理病理 9 學分</span>
+        <p>領域必修課程之外，另有下方 callout 說明的實務規則。</p>
+        <div class="tip">各位老師開設的「特論」課程＝lab meeting，同時計入心理病理學領域的必修學分。</div>
+      </div>
+      <div class="domain">
+        <span class="badge">心理衡鑑 6 學分</span>
+        <p>領域必修課程依系上規劃修畢。</p>
+      </div>
+      <div class="domain">
+        <span class="badge">心理治療 6 學分</span>
+        <p>領域必修課程依系上規劃修畢。</p>
+      </div>
+    </div>
+
+    <div class="table-wrap">
+      <div class="table-caption">必修部分（含必選 6 學分，合計 29 學分，不含碩士論文）</div>
+      <table class="courses">
+        <thead>
+          <tr><th>課程</th><th>學分</th><th>備註</th></tr>
+        </thead>
+        <tbody id="course-table-body">
+        </tbody>
+      </table>
+    </div>
+
+    <details class="more">
+      <summary>「高等××心理學」擇一清單</summary>
+      <p>＊為建議優先：<b>＊高等認知神經科學、＊高等人格社會心理學、＊高等心理病理學</b>、高等發展心理學、高等工商心理學、高等心理計量學。</p>
+    </details>
+    <details class="more">
+      <summary>領域必選三類（擇一類）</summary>
+      <ol>
+        <li>精神醫療：進階心理診斷與衡鑑＋進階心理治療學</li>
+        <li>健康心理：臨床健康心理治療＋臨床健康心理衡鑑</li>
+        <li>臨床神經：高等臨床神經心理學一＋臨床神經心理衡鑑</li>
+      </ol>
+      <p style="margin-top:10px">附註：任一領域課程若因故無法開課，可提相近課程送臨床組核定抵免。</p>
+    </details>
+  </section>
+
+  <!-- §3.3 學術倫理 -->
+  <div class="ethics-section" id="ethics">
+    <main style="padding-top:1px">
+      <div class="section-head">
+        <span class="zh-num">全校共同要求</span>
+        <h2>學術倫理課程（全校要求）</h2>
+      </div>
+      <p class="lede">這不是臨床組的規定，而是臺大對所有碩、博士班學生的共同要求：入學第一學年結束前，須修習完成至少 6 小時學術倫理課程。</p>
+
+      <div class="ethics-cards">
+        <div class="ethics-card">
+          <span class="no">1</span>
+          <h3>線上課程</h3>
+          <p>修習「臺灣學術倫理教育資源中心」網路課程，並通過總測驗取得修課證明。</p>
+        </div>
+        <div class="ethics-card">
+          <span class="no">2</span>
+          <h3>實體課程／研討會</h3>
+          <p>修習校內外各單位開授之相關課程成績及格，或參加研討會，並提出學術倫理相關內容時數證明（課程及時數須經學術倫理課程委員會認證）。</p>
+        </div>
+        <div class="ethics-card">
+          <span class="no">3</span>
+          <h3>入學前已修畢申請免修</h3>
+          <p>入學前已修習通過學術倫理相關課程累計 6 小時者，於入學當學年度出具修課證明申請免修（須經認證）。</p>
+        </div>
+      </div>
+
+      <div class="ethics-warn">⚠️ 未修習通過（或未核准免修）學術倫理課程者，不得申請學位考試。</div>
+    </main>
+  </div>
+
+  <!-- §3.4 實習規定 -->
+  <section id="internship">
+    <div class="section-head">
+      <span class="zh-num">臨床實作</span>
+      <h2>實習規定</h2>
+    </div>
+
+    <div class="card">
+      <h3>基本架構</h3>
+      <p>一年全職實習，分兩階段：<b>7 月 1 日－12 月 31 日</b> 與 <b>1 月 1 日－6 月 30 日</b>，每日依實習機構規定時間實習。實習領域目前以三大醫療機構為主：精神醫療／健康醫療／神經醫療機構（未來如有新領域再酌予加入）。細節參照《臨床組臨床心理學實習要點》最新版。</p>
+    </div>
+
+    <div class="section-head" style="margin:44px 0 10px">
+      <h3 style="color:var(--blue-deep)">申請前提</h3>
+    </div>
+
+    <div class="step">
+      <div class="rail"><div class="no">1</div></div>
+      <div class="card"><p>確認指導教授與其領域</p></div>
+    </div>
+    <div class="step">
+      <div class="rail"><div class="no">2</div></div>
+      <div class="card"><p>完成所選實習領域的<b>領域相關課程</b>（先修完成後方能申請）</p></div>
+    </div>
+    <div class="step">
+      <div class="rail"><div class="no">3</div></div>
+      <div class="card"><p>選擇實習單位——所選單位領域<b>必須至少半學期與指導教授之領域相符</b></p></div>
+    </div>
+    <div class="step">
+      <div class="rail"><div class="no">4</div></div>
+      <div class="card"><p>提出申請</p></div>
+    </div>
+
+    <div class="card" style="margin-top:8px">
+      <div class="warn">若考慮邀請一般組教授擔任共同指導教授，實習單位仍必須依「臨床組教師」的領域挑選，且務必提早同時通知臨床組教授與一般組教授。</div>
+    </div>
+  </section>
+
+  <!-- §3.5 碩士論文 -->
+  <section id="thesis">
+    <div class="section-head">
+      <span class="zh-num">學位完成</span>
+      <h2>碩士論文</h2>
+    </div>
+    <div class="card">
+      <ul>
+        <li>碩士論文 6 學分，必修，<b>不計入 29 學分</b>。</li>
+        <li>亦可採「臨床心理個案研究報告」之形式。</li>
+        <li>提醒：碩三整年全職實習通常無暇寫論文，論文主要戰場在碩三下～碩四（呼應四年地圖）。</li>
+        <li>學術倫理未完成者不得申請學位考試（詳見 <a href="#ethics">學術倫理</a>）。</li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- §3.6 四年地圖 -->
+  <section id="timeline">
+    <div class="section-head">
+      <span class="zh-num">修業節奏</span>
+      <h2>四年地圖</h2>
+      <p>多數同學以四年完成學業；以下為常見節奏，並非硬性規定。</p>
+    </div>
+    <div class="timeline">
+      <div class="tl-node">
+        <div class="year">碩一</div>
+        <p>修課為主；完成學術倫理 6 小時。</p>
+      </div>
+      <div class="tl-node">
+        <div class="year">碩二</div>
+        <p>修畢多數學分；確定實習領域並完成領域先修課程；準備論文計畫；申請實習。</p>
+      </div>
+      <div class="tl-node">
+        <div class="year">碩三</div>
+        <p>一年全職實習（7/1 起兩階段）。</p>
+        <span class="flag">這一年通常沒空寫論文</span>
+      </div>
+      <div class="tl-node">
+        <div class="year">碩三下－碩四</div>
+        <p>論文撰寫與學位口試。</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- §3.7 臨床組師資 -->
+  <section id="faculty">
+    <div class="section-head">
+      <span class="zh-num">師資介紹</span>
+      <h2>臨床組師資</h2>
+    </div>
+    <div class="faculty-grid" id="faculty-grid"></div>
+  </section>
+
+  <!-- §3.8 空間借用連結區 -->
+  <div class="banner">
+    <div class="ico">🏫</div>
+    <div class="text">
+      <h3>要借臨床組空間？</h3>
+      <p>空間借用行事曆查詢與線上申請，請到臨床組空間借用網站。</p>
+    </div>
+    <a class="btn btn-warm" href="https://ian2003227.github.io/ntu-clinical-space-booking/" target="_blank" rel="noopener">前往空間借用 →</a>
+  </div>
+
+  <!-- §3.9 下載區 -->
+  <div class="section-head">
+    <span class="zh-num">官方文件</span>
+    <h2>下載規定原文</h2>
+  </div>
+  <div class="downloads">
+    <a class="btn btn-solid" href="assets/docs/clinical-course-regulations.pdf" download>📄 臨床心理學組課程規定（PDF）</a>
+    <a class="btn btn-line" href="assets/docs/ntu-academic-ethics.pdf" download>📄 臺大學術倫理課程修課實施要點（PDF）</a>
+  </div>
+
+  <p class="disclaimer">本網站為學生自行整理之導覽資訊，正式規定以心理學系系辦公室及教務處公告為準。</p>
+  <p class="updated" id="last-updated"></p>
+</main>
+
+<footer>
+  國立臺灣大學心理學系 臨床心理學組
+</footer>
+
+<script>
+(function () {
+  'use strict';
+  fetch('data.json?v=' + Date.now())
+    .then(res => res.json())
+    .then(data => {
+      const tbody = document.getElementById('course-table-body');
+      data.courses.forEach(c => {
+        const tr = document.createElement('tr');
+        tr.innerHTML = `<td>${c.name}</td><td>${c.credits}</td><td>${c.note}</td>`;
+        tbody.appendChild(tr);
+      });
+
+      const grid = document.getElementById('faculty-grid');
+      data.faculty.forEach(f => {
+        const div = document.createElement('div');
+        div.className = 'faculty-card';
+        div.innerHTML = `
+          <img src="${f.photo}" alt="${f.name}">
+          <h3>${f.name}</h3>
+          <div class="title">${f.title}</div>
+          <div class="interests">${f.interests}</div>
+          <a class="mail" href="mailto:${f.email}">${f.email}</a>
+          <a class="profile" href="${f.profileUrl}" target="_blank" rel="noopener">系網完整介紹 →</a>
+        `;
+        grid.appendChild(div);
+      });
+
+      document.getElementById('last-updated').textContent = '最後更新：' + data.lastUpdated;
+    })
+    .catch(e => console.error('data.json 載入失敗', e));
+})();
+</script>
+
+</body>
+</html>
